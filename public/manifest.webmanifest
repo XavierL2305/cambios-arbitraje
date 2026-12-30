@@ -1,0 +1,18 @@
+{
+  "name": "Cambios & Arbitraje · COP · Bs · USDT",
+  "short_name": "Cambios",
+  "description": "Calculadora en vivo de cambios COP → Bs → USDT y USDT → Bs → USD efectivo con tasas TRM, BCV y Binance P2P.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f1419",
+  "theme_color": "#0f1419",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

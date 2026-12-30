@@ -1,0 +1,8 @@
+node_modules
+dist
+.wrangler
+.dev.vars
+*.local
+wrangler.jsonc
+worker-configuration.d.ts
+*.tsbuildinfo
